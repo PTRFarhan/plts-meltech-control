@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "plts": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}
